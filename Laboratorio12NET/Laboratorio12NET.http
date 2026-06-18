@@ -1,0 +1,6 @@
+@Laboratorio12NET_HostAddress = http://localhost:5077
+
+GET {{Laboratorio12NET_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
